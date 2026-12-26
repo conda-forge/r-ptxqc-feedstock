@@ -3,7 +3,7 @@
 
 package:
   name: r-ptxqc
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 854ce55a6c6f929165c786e2a52550cee5b372e03b7aa36819c473b207223767
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
